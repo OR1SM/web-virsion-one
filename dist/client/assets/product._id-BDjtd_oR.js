@@ -1,0 +1,1 @@
+import{j as o}from"./index-BFr_uQkO.js";import{L as t}from"./Layout-DGfji1UT.js";const r=()=>o.jsx(t,{children:o.jsx("div",{className:"p-16 text-center",children:"Product not found."})});export{r as notFoundComponent};

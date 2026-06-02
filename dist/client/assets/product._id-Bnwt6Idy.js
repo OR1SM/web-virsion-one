@@ -1,0 +1,1 @@
+import{j as r}from"./index-BFr_uQkO.js";import{L as e}from"./Layout-DGfji1UT.js";const m=({error:o})=>r.jsx(e,{children:r.jsx("div",{className:"p-16 text-center",children:o.message})});export{m as errorComponent};
